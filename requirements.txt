@@ -1,0 +1,9 @@
+unsloth
+transformers
+datasets
+torchaudio
+accelerate
+peft
+soundfile
+librosa
+indic-nlp-library
